@@ -1,0 +1,298 @@
+{
+  "main": {
+    "id": "5196e83f3e957fd6",
+    "type": "split",
+    "children": [
+      {
+        "id": "5904db4cb4ff3927",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2521843d391123b9",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7995025a2f346738",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "23a19e7153f94027",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Readme.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Readme"
+            }
+          },
+          {
+            "id": "bdc8efb0c3b67387",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Books/Ikigai.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ikigai"
+            }
+          },
+          {
+            "id": "96137c88b110aad5",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "d14af5d7ab87d171",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Readme.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Readme"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4963a5cfd57dc399",
+    "type": "split",
+    "children": [
+      {
+        "id": "a4c1bc689598ebe8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3be3369880827088",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c61adb78fad39fe7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#theory",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "da2eef1d4e584113",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "fc052a52f317d297",
+    "type": "split",
+    "children": [
+      {
+        "id": "62d62cc65221039b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d08786ca5340cacd",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "0481e905b358d71f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "64212aa9b5e27efd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "42951ef280098482",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "e5a87c3480b0b1ab",
+            "type": "leaf",
+            "state": {
+              "type": "juggl_nodes",
+              "state": {},
+              "icon": "ag-node-list",
+              "title": "Juggl nodes"
+            }
+          },
+          {
+            "id": "a564f2ff957a5485",
+            "type": "leaf",
+            "state": {
+              "type": "juggl_style",
+              "state": {},
+              "icon": "ag-style",
+              "title": "Juggl style"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "juggl:Juggl global graph": false
+    }
+  },
+  "active": "2521843d391123b9",
+  "lastOpenFiles": [
+    "Readme.md",
+    "vFlat/pdf/Simplification class notes 18_08_3025_20250818.pdf",
+    "tpe_06_02_2025.pdf",
+    "2024/Dec/241228-102527.md",
+    "vFlat/pdf/Neepco _extra.pdf",
+    "tags.json",
+    "2024/Dec/241227-180621.md",
+    "index.json",
+    "vFlat/pdf/fee_structure.pdf",
+    "22_01_2025_tpe.pdf",
+    "BACKLOG STUD LIST  15 JAN 2025.xlsx",
+    "TPE_20_01_2025.pdf",
+    "tpe_20_02_2025.pdf",
+    "Obsidian/DocsScannerBackups/1062290414289316_1062290453750730.jpg",
+    "Obsidian/Book for Phase 2.md",
+    "Obsidian/DocsScannerBackups/4338968203078_4338977625874.jpg",
+    "Obsidian/scholarship/10.income oct 2024-1(1566957324388822).jpg",
+    "Obsidian/web_dev_md/simple website.md",
+    "Obsidian/scholarship/ration_card-1(1566946882647101).jpg",
+    "Obsidian/python_md/Dicto loop.md",
+    "journal with date/2025-07-30.md",
+    "Obsidian/web_dev_md/css/5. pseudo class variations.md",
+    "Obsidian/python_md/Strings.md",
+    "Obsidian/DocsScannerBackups/1565674776628766_1565674843101564.jpg",
+    "Obsidian/python_md/multiple-if.md",
+    "2025/Jan/250117-102439.md",
+    "Obsidian/DocsScannerBackups/1566515825450955_1566515836508262.jpg",
+    "Obsidian/DocsScannerBackups/2241449183933_2241459362102.jpg",
+    "Obsidian/How to Write a Good Intro.md",
+    "Obsidian/DocsScannerBackups/1062290414289316_1062328738146310.jpg",
+    "Obsidian/rac prep.md",
+    "Obsidian/DOM_prep.md",
+    "Obsidian/python_md/string formatting.md",
+    "Obsidian/python.excalidraw.png",
+    "Obsidian/web_dev_md/html/New tags in HTML 5.md",
+    "Obsidian/Strategy for ESI  English.md",
+    "Obsidian/python_md/pop function.md",
+    "2025_obsidian/HOME.md",
+    "Obsidian/python_md/for loops.md",
+    "Obsidian/python_md/change case function.md",
+    "Obsidian/DocsScannerBackups/1565999496669303_1565999522425524.jpg",
+    "Obsidian/python_md/Floats.md",
+    "2025/Jan/250112-145158.md",
+    "2025/Jan/250109-100101.md",
+    "2025/Jan/250110-162329.md",
+    "Obsidian/web_dev_md/css/css.md",
+    "Obsidian/web_dev_md/canvas/mindmap_web_dev.canvas",
+    "Obsidian/python_md/mindmap_py.canvas",
+    "Obsidian/9. resources/ai.canvas",
+    "Untitled.canvas"
+  ]
+}

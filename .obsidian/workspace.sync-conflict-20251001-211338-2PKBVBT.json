@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "a00e6de6464e0b17",
+    "type": "split",
+    "children": [
+      {
+        "id": "243165c541680a3b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aacbf66052736138",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "journal with date/2025-07-30.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-07-30"
+            }
+          }
+        ]
+      },
+      {
+        "id": "618a04e26824897b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3e1d3721ae00eedd",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "efdd3092703ea5bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "db518bb058698590",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "689a32effeb81f62",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a7eacf3822c66a32",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c8d4ea8974450e36",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d264f74f43997d91",
+    "type": "split",
+    "children": [
+      {
+        "id": "91ba54d907dd0cd0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7f6248602a7d6a11",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "journal with date/2025-07-30.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2025-07-30"
+            }
+          },
+          {
+            "id": "3f314e1ff6155b28",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "journal with date/2025-07-30.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2025-07-30"
+            }
+          },
+          {
+            "id": "79965cc9c6e8abf0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "93448fbd9e6d2f6f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "journal with date/2025-07-30.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2025-07-30"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "689a32effeb81f62",
+  "lastOpenFiles": [
+    "DocsScannerBackups/2237536787728603_2237554751554819.jpg",
+    "DocsScannerBackups/2231043804131900_2231055599805824.jpg",
+    "tags.json",
+    "Obsidian/4. Journaling/2025-01-15 (Thu).md",
+    "Obsidian/web_dev_md/html/New tags in HTML 5.md",
+    "phone_md/inner engineering/joy.md",
+    "DocsScannerBackups/2758949527043773_2758949536166041.jpg",
+    "DocsScannerBackups/2758900193053638_2758900215553042.jpg",
+    "DocsScannerBackups/2758900193053638_2758916185744669.jpg",
+    "DocsScannerBackups/2231394594147466_2231394611400819.jpg",
+    "Obsidian/web_dev_md/css/8. Animation.md",
+    "DocsScannerBackups/2825001329940606_2825115157303779.jpg",
+    "embeddings.json",
+    "Obsidian/4. Journaling/2024-12-11 (sat).md",
+    "DocsScannerBackups/2105845721068920_2105846850010141.jpg",
+    "phone_md/inner engineering/mind.md",
+    "DocsScannerBackups/1963490308838510_1963508338903782.jpg",
+    "DocsScannerBackups/407230937668726_407230963080412.jpg",
+    "2025/Jan/250117-102439.md",
+    "2025/Jan/250109-100101.md",
+    "2025/Jan/250110-162703.md",
+    "Obsidian/web_dev_md/css/6. Fonts.md",
+    "DocsScannerBackups/2105845721068920_2105845746890878.jpg",
+    "app_dump/sysui_dump3.gz",
+    "phone_md/inner engineering/part 1.md",
+    "TPE_21_01_2025.pdf",
+    "Obsidian/python_md/Set.md",
+    "2025/Jan/250110-184151.md",
+    "app_dump/sysui_dump0.gz",
+    "phone_md/Untitled.md",
+    "Obsidian/python_md/loops.md",
+    "tpe_reheater_n_aph.pdf",
+    "phone_md/journal.md",
+    "Obsidian/python_md/while loops.md",
+    "Obsidian/4. Journaling/2023-12-23 (Mon).md",
+    "Obsidian/python_md/classes.md",
+    "Obsidian/4. Journaling/2024-12-08 (Sun).md",
+    "highlights.json",
+    "phone_md/inner engineering/energy.md",
+    "Obsidian/4. Journaling/2024-12-12 (sun).md",
+    "phone_md/inner engineering/Body.md",
+    "Obsidian/python_md/functions.md",
+    "2024/Dec/241227-180621.md",
+    "BACKLOG STUD LIST  15 JAN 2025.xlsx",
+    "tpe_10_02_2025.pdf",
+    "tpe_06_02_2025.pdf",
+    "Obsidian/web_dev_md/canvas/mindmap_web_dev.canvas",
+    "Obsidian/9. resources/ai.canvas",
+    "Obsidian/python_md/mindmap_py.canvas"
+  ]
+}

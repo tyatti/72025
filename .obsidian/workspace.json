@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "485960164dd743f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "af584817b8400bb5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "07f3a93c64c56f9a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "2904c8c7781cbc99",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "tribology/industrial_tribology.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "industrial_tribology"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "324a3c180c43068d",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f0ed35072341389",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5e4adb96c758decc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f04ba31328f04a0d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#psychoanalysis",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "12c45fd31b030ed8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "efa89032500cc80a",
+    "type": "split",
+    "children": [
+      {
+        "id": "edaca8ef3e40bdd0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b7be9c950bab0bc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "df338a8ff075bdd8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "2a90c59e704dc971",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "09328d5dd1585ed5",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-omnivore:Omnivore": false
+    }
+  },
+  "active": "07f3a93c64c56f9a",
+  "lastOpenFiles": [
+    "tribology/industrial_tribology.md",
+    "soft_computing/soft_computing.md",
+    "meachanical_system_design_and_automation/mechanical_system_design_and_automation.md",
+    "entrepreneur/entrepreneur_development.md",
+    "entrepreneur/class_notes_ed.jpeg",
+    "entrepreneur/Entrepreneurship_Development.pdf",
+    "entrepreneur/ENTREPRENEURSHIP-DEVELOPMENT-III-BBA.pdf",
+    "meachanical_system_design_and_automation/Mechanical system design..pdf",
+    "soft_computing/Soft_Computing_Summary_and_Solutions.pdf",
+    "7th_sem_mid_term/tribology/lub oil  and related properties.pdf",
+    "7th_sem_mid_term/tribology/Basics of Tribology.pdf",
+    "7th_sem_mid_term/tribology/basics of engine tribology.pdf",
+    "7th_sem_mid_term/tribology/measurement and friction.pdf",
+    "7th_sem_mid_term/meachanical_system_design_and_automation/Adobe Scan 13 Aug 2025.pdf",
+    "7th_sem_mid_term/meachanical_system_design_and_automation/Adobe Scan 13 Aug 2025 (1).pdf",
+    "Reflect.md",
+    "book_notes.md",
+    "Soft_Computing/Untitled.md",
+    "industrial_tribology/start.md",
+    "industrial_tribology/10_06:52PM_09-10-2025.png",
+    "industrial_tribology/00_06:52PM_09-10-2025.png",
+    "Psychology/01_Theories/Logotherapy_Frankl.md",
+    "Psychology/Readme.md",
+    "RBI/rbi.md",
+    "Why We Sleep (Matthew Walker) (Z-Library).pdf.md",
+    "RBI/source/06_06:38PM_02-10-2025.png",
+    "2025_obsidian/RBI Grade B 2025 Guide Book.pdf.md"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "file:mechanical_system_design_and_automation",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "file:soft_computing",
+      "color": {
+        "a": 1,
+        "rgb": 14547456
+      }
+    },
+    {
+      "query": "file:entrepreneur_development",
+      "color": {
+        "a": 1,
+        "rgb": 8147680
+      }
+    },
+    {
+      "query": "file:industrial_tribology",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.21691176470588,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.25,
+  "repelStrength": 7.79411764705882,
+  "linkStrength": 1,
+  "linkDistance": 217,
+  "scale": 0.7590899774494817,
+  "close": false
+}
