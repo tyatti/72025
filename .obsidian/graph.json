@@ -1,5 +1,5 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "",
   "showTags": true,
   "showAttachments": true,
@@ -36,16 +36,16 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1.21691176470588,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": true,
+  "nodeSizeMultiplier": 1.61323529411765,
+  "lineSizeMultiplier": 2.18970588235294,
+  "collapse-forces": false,
   "centerStrength": 0.25,
   "repelStrength": 7.79411764705882,
   "linkStrength": 1,
   "linkDistance": 217,
-  "scale": 0.7590899774494817,
-  "close": false
+  "scale": 0.7191416178301873,
+  "close": true
 }

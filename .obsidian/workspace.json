@@ -18,6 +18,34 @@
             }
           },
           {
+            "id": "f3b53a27ab72ce9c",
+            "type": "leaf",
+            "state": {
+              "type": "split-diff-view",
+              "state": {
+                "aFile": ".obsidian/community-plugins.json",
+                "bFile": ".obsidian/community-plugins.json",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: community-plugins.json"
+            }
+          },
+          {
+            "id": "87acccdbe3837953",
+            "type": "leaf",
+            "state": {
+              "type": "split-diff-view",
+              "state": {
+                "aFile": "test.md",
+                "bFile": "test.md",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: test"
+            }
+          },
+          {
             "id": "2904c8c7781cbc99",
             "type": "leaf",
             "state": {
@@ -31,7 +59,8 @@
               "title": "industrial_tribology"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -157,17 +186,27 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "bbe3603f61df253a",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -178,23 +217,27 @@
       "obsidian-omnivore:Omnivore": false
     }
   },
-  "active": "07f3a93c64c56f9a",
+  "active": "87acccdbe3837953",
   "lastOpenFiles": [
-    "tribology/industrial_tribology.md",
-    "soft_computing/soft_computing.md",
-    "meachanical_system_design_and_automation/mechanical_system_design_and_automation.md",
+    "ignore.md",
     "entrepreneur/entrepreneur_development.md",
-    "entrepreneur/class_notes_ed.jpeg",
+    "yo yo test.md",
+    "Untitled 3.base",
+    "Untitled 2.base",
+    "Untitled.base",
+    "Untitled 1.base",
     "entrepreneur/Entrepreneurship_Development.pdf",
+    "soft_computing/soft_computing.md",
     "entrepreneur/ENTREPRENEURSHIP-DEVELOPMENT-III-BBA.pdf",
+    "README.md",
+    "preview.png",
+    "tribology/industrial_tribology.md",
+    "meachanical_system_design_and_automation/mechanical_system_design_and_automation.md",
+    "entrepreneur/class_notes_ed.jpeg",
     "meachanical_system_design_and_automation/Mechanical system design..pdf",
     "soft_computing/Soft_Computing_Summary_and_Solutions.pdf",
     "7th_sem_mid_term/tribology/lub oil  and related properties.pdf",
     "7th_sem_mid_term/tribology/Basics of Tribology.pdf",
-    "7th_sem_mid_term/tribology/basics of engine tribology.pdf",
-    "7th_sem_mid_term/tribology/measurement and friction.pdf",
-    "7th_sem_mid_term/meachanical_system_design_and_automation/Adobe Scan 13 Aug 2025.pdf",
-    "7th_sem_mid_term/meachanical_system_design_and_automation/Adobe Scan 13 Aug 2025 (1).pdf",
     "Reflect.md",
     "book_notes.md",
     "Soft_Computing/Untitled.md",
